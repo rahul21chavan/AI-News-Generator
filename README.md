@@ -13,7 +13,7 @@ A Streamlit app that drafts a blog-style article on any topic using Google Gemin
 ## Run locally
 
 ```bash
-pip install streamlit python-dotenv google-generativeai
+pip install -r requirements.txt
 echo "GEMINI_API_KEY=your-key" > .env
 streamlit run newsgen.py
 ```
